@@ -1,0 +1,65 @@
+.main-div{
+     height:600;
+     width: 200;
+     background-color: rgb(255, 255, 255);
+     display: flex;
+     
+}
+
+.traffic-light{
+     display: inline;
+     border: 2px solid rgb(2, 2, 2);
+     height: auto;
+     width: 185px; 
+     background-color: cadetblue;
+     margin-left: 640px;
+     margin-top: 25px;
+     padding: 10px;
+} 
+
+
+.sub-div1{
+     height: 100px;
+     width: 100px;
+     background-color: red;
+     border-radius: 50%;
+     border: 2px solid brown;
+     /* padding-left:  40px;
+     padding-right:  40px;
+     padding-top:  40px;
+     padding-bottom:  40px; */
+}
+.sub-div2{
+     height: 100px;
+     width: 100px;
+     background-color: yellow;
+     border-radius: 50%;
+     border: 2px solid brown;
+     /* padding-left:  40px;
+     padding-right:  40px;
+     padding-top:  40px;
+     padding-bottom:  40px; */
+}
+.sub-div3{
+     height: 100px;
+     width: 100px;
+     background-color: green;
+     border-radius: 50%;
+     border: 2px solid brown;
+     /* padding-left:  40px;
+     padding-right:  40px;
+     padding-top:  40px;
+     padding-bottom:  40px; */
+
+}
+
+div{
+     text-align: center;
+
+}
+
+
+p{
+     color: rgb(0, 0, 0);
+     font-size: 30px;
+}

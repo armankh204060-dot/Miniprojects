@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Psywell - AI Wellness Companion</title>
+<link rel="stylesheet" href="psywell.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Psywell</div>
+
+<nav id="nav">
+<a href="#home">Home</a>
+<a href="#mental">Mental Health</a>
+<a href="#physical">Physical Health</a>
+<a href="#student">Student Support</a>
+<a href="#feedback">Feedback</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<button class="menu" onclick="toggleMenu()">☰</button>
+
+</header>
+
+<section id="home" class="hero">
+
+<div class="hero-container">
+
+<img src="psywell1.png.jpeg" class="logo-img">
+
+<h1>Psywell</h1>
+
+<p>Your AI Wellness Companion for Students</p>
+
+<button onclick="welcome()">Start Your Wellness Journey</button>
+
+</div>
+
+</section>
+
+<section id="mental">
+
+<h2>Mental Health Support</h2>
+
+<ul>
+<li>Stress management tips</li>
+<li>Breathing exercises</li>
+<li>Motivation guidance</li>
+</ul>
+
+</section>
+
+<section id="physical">
+
+<h2>Physical Health</h2>
+
+<ul>
+<li>Daily exercise tips</li>
+<li>Healthy diet guidance</li>
+<li>Better sleep habits</li>
+</ul>
+
+</section>
+
+<section id="student">
+
+<h2>Student Support</h2>
+
+<ul>
+<li>Pomodoro study technique</li>
+<li>Focus improvement</li>
+<li>Time management</li>
+</ul>
+
+</section>
+
+<section class="mood">
+
+<h2>How are you feeling today?</h2>
+
+<button onclick="setMood('happy')">😊 Happy</button>
+<button onclick="setMood('stressed')">😟 Stressed</button>
+<button onclick="setMood('sad')">😔 Sad</button>
+
+<p id="moodResult"></p>
+
+</section>
+
+<section class="quotes">
+
+<h2>Daily Motivation</h2>
+
+<p id="quote"></p>
+
+<button onclick="newQuote()">New Quote</button>
+
+</section>
+
+<section id="feedback" class="feedback">
+
+<h2>Student Feedback</h2>
+
+<p>Your feedback helps us improve Psywell.</p>
+
+<form id="feedbackForm">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<select required>
+<option value="">Rate your experience</option>
+<option>Excellent ⭐⭐⭐⭐⭐</option>
+<option>Good ⭐⭐⭐⭐</option>
+<option>Average ⭐⭐⭐</option>
+<option>Poor ⭐⭐</option>
+</select>
+
+<select required>
+<option value="">What should we improve?</option>
+<option>Website Design</option>
+<option>Mental Health Content</option>
+<option>Physical Health Tips</option>
+<option>Student Support</option>
+<option>AI Features</option>
+</select>
+
+<textarea placeholder="Write your feedback or suggestions..." required></textarea>
+
+<button type="submit">Submit Feedback</button>
+
+</form>
+
+<p id="feedbackMessage"></p>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Us</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea placeholder="Your Message"></textarea>
+
+<button type="submit">Send</button>
+
+</form>
+
+</section>
+
+<button class="darkBtn" onclick="darkMode()">Dark Mode</button>
+
+<footer>
+
+<p>© 2026 Psywell | Wellness for Students</p>
+
+</footer>
+
+<script src="psywell.js"></script>
+
+</body>
+</html>
