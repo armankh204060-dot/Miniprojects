@@ -30,7 +30,7 @@
 import random
 import string
 
-pass_len = 6
+pass_len = 6 # digit 
 charValues = string.digits
 
 password = "".join([random.choice(charValues) for i in range(pass_len)])
